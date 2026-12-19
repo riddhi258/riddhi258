@@ -42,45 +42,15 @@ Welcome to my GitHub profile! I'm passionate about building modern, responsive, 
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riddhi258&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riddhi258&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=riddhi258&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://github-profile-trophy.vercel.app/?username=riddhi258&theme=tokyonight&no-frame=true&no-bg=true&column=6](https://github-profile-trophy.vercel.app/?username=riddhi258\&theme=tokyonight\&no-frame=true\&no-bg=true\&column=6)"
-&#x20;   alt="GitHub Trophies"
-&#x20;   width="100%"
-&#x20; />
-\</p>
-
----
-
 ## 📈 Contribution Graph
 
-\<p align="center">   \<img     src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riddhi258&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riddhi258\&theme=tokyo-night\&hide_border=true\&area=true)"     alt="GitHub Contribution Graph"     width="100%"   /> \</p>
+![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riddhi258&theme=tokyo-night&hide_border=true&area=true)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/riddhi258](https://github.com/riddhi258)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>
-&#x20; \</a>
-\</p>
-
+[![GitHub](https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge&logo=github)](https://github.com/riddhi258)
 
 ---
 
