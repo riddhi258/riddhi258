@@ -1,65 +1,80 @@
-# 👋 Hi, I'm Riddhi Upadhyay!
+# 👋 Hey there, I'm Riddhi Upadhyay!
 
-### 💻 Full Stack Developer | React.js Developer | Tech Enthusiast
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=Riddhi%20Upadhyay&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Creative%20Thinker&descAlignY=55&descSize=17" width="100%" />
+</p>
 
-Welcome to my GitHub profile! I'm passionate about building modern, responsive, and user-friendly web applications. I enjoy exploring new technologies, solving problems, and turning creative ideas into functional digital experiences.
+<p align="center">
+  <a href="https://github.com/riddhi258">
+    <img src="https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
----
 
-## 🚀 About Me
 
-- 💻 Passionate about web development.
-- ⚛️ Working with React.js and modern JavaScript.
-- 🎨 Interested in UI/UX and responsive web design.
-- 🔧 Building projects using frontend and backend technologies.
-- 📚 Always learning and improving my development skills.
-- 🤝 Open to collaboration and exciting projects.
+## 👩‍💻 About Me
 
----
+I'm a passionate **Full Stack Developer** who loves creating modern, responsive, and user-friendly applications.
 
-## 🛠️ Tech Stack
+- 💻 Interested in full-stack web development.
+- ⚛️ Building interactive applications with React.js.
+- 🎨 Passionate about UI/UX and responsive design.
+- ⚙️ Exploring backend development and API integration.
+- 📚 Continuously learning new technologies.
+- 🤝 Open to collaboration and exciting opportunities.
+
+
+
+## 💻 My Tech Arsenal
 
 ### 🎨 Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+</p>
 
 ### ⚙️ Backend Development
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python" />
+</p>
 
-### 🗄️ Database & Tools
+### 🗄️ Database & Development Tools
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode" />
+</p>
 
----
 
-## 📈 Contribution Graph
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=riddhi258&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riddhi258&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=riddhi258&theme=tokyonight&hide_border=true" />
+</p>
+
+
+
+## 📈 Contribution Activity
 
 ![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riddhi258&theme=tokyo-night&hide_border=true&area=true)
 
----
 
-## 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge&logo=github)](https://github.com/riddhi258)
-
----
+<p align="center">
+  ✨ Thanks for visiting my profile!
+  Keep Learning. Keep Building. Keep Growing. 🚀
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C9A7&height=120&section=footer" width="100%" />
-</p>
-
-<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
-
-<p align="center">
-  <i>Keep Learning • Keep Building • Keep Growing 🚀</i>
 </p>
