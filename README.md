@@ -57,27 +57,30 @@ Welcome to my GitHub profile! I'm passionate about building modern, responsive, 
 
 ## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=riddhi258&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-profile-trophy.vercel.app/?username=riddhi258&theme=tokyonight&no-frame=true&no-bg=true&column=6](https://github-profile-trophy.vercel.app/?username=riddhi258\&theme=tokyonight\&no-frame=true\&no-bg=true\&column=6)"
+&#x20;   alt="GitHub Trophies"
+&#x20;   width="100%"
+&#x20; />
+\</p>
 
 ---
 
 ## 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=riddhi258&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
+\<p align="center">   \<img     src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riddhi258&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=riddhi258\&theme=tokyo-night\&hide_border=true\&area=true)"     alt="GitHub Contribution Graph"     width="100%"   /> \</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/riddhi258">
-    <img src="https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/riddhi258](https://github.com/riddhi258)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-riddhi258-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>
+&#x20; \</a>
+\</p>
+
 
 ---
 
