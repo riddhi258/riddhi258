@@ -54,7 +54,9 @@ I'm a passionate **Full Stack Developer** who loves creating modern, responsive,
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riddhi258&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Friddhi258&query=%24.public_repos&label=Total%20Repositories&color=6A5ACD&style=for-the-badge&logo=github" />
+</p>
 
 ## 🔥 Contribution Streak
 
